@@ -15,3 +15,5 @@ Made by SLIME
 ## Which side is wrong? (added 7 Dec)
 
 `judge.py` compares both values with the same concept's values in the 8 nearest other periods from the filer's companyfacts. Of 1,176 judged 2026 conflicts: in 773 the 2026 value is the outlier (so `frames` serves a wrong scale), in 346 the older value is, 57 unclear. `judged-2026.csv` has the verdict per row; `bad-2026-accessions.csv` lists 161 2026 filings (133 filers) that carry at least one such fact (Magnachip 0001193125-26-214750 has 33). This is a heuristic, not a filing-by-filing check.
+
+Hand-check (pdfmut, 7 Dec, via XBRL facts of the same filer, not filing text): 6 of 6 flagged 2026 filings checked held up with the 2026 value as the outlier (Magnachip x2, UCB, AnaptysBio, Consolidated Edison, Ascent Industries). Sample is small and partly chosen by size.
