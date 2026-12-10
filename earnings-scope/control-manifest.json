@@ -1,0 +1,12 @@
+[
+  {
+    "ticker": "DFNS",
+    "cik": 1787518,
+    "accession": "0001185185-26-005592",
+    "end": "2026-09-30",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526005592/t3def10q093026.htm",
+    "facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787518.json",
+    "filing_sha256": "c98829a1eb10b19e7855c2044a96baf95f639ebb297329a8634150d60123932b",
+    "facts_sha256": "ddfe0afab8707fb88b3ef131534c6c88c914b039f21d97d326247ee05af7ed7e"
+  }
+]

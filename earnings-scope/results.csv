@@ -1,0 +1,17 @@
+ticker,accession,start,end,baseline,status,parent,parent_tag,parent_id,standard_id,nci_id,filing_url
+AGYS,0001193125-26-431934,2026-07-01,2026-09-30,13177000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/78749/000119312526431934/agys-20260930.htm
+UNF,0001628280-26-047621,2026-03-01,2026-05-30,19916000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/717954/000162828026047621/unf-20260530.htm
+MGRC,0001193125-26-436106,2026-07-01,2026-09-30,48803000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/752714/000119312526436106/mgrc-20260930.htm
+CSW,0001624794-26-000057,2026-07-01,2026-09-30,47342000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/1624794/000162479426000057/cswi-20260930.htm
+CON,0002014596-26-000077,2026-07-01,2026-09-30,65886000,parent_agrees,6.5886E+7,us-gaap:NetIncomeLoss,f-153,,,https://www.sec.gov/Archives/edgar/data/2014596/000201459626000077/cghp-20260930.htm
+GTES,0001628280-26-068578,2026-06-28,2026-09-26,86500000,parent_agrees,8.65E+7,us-gaap:NetIncomeLoss,f-100,,,https://www.sec.gov/Archives/edgar/data/1718512/000162828026068578/gtes-20260926.htm
+PFBC,,,,,unavailable,,,,,,
+SCL,0001193125-26-447581,2026-07-01,2026-09-30,17813000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/94049/000119312526447581/scl-20260930.htm
+APLE,0001193125-26-449872,2026-07-01,2026-09-30,60473000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/1418121/000119312526449872/aple-20260930.htm
+RHP,0001104659-26-121837,2026-07-01,2026-09-30,40208000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/1040829/000110465926121837/rhp-20260930x10q.htm
+VIR,0001628280-26-070273,2026-07-01,2026-09-30,-96252000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm
+NX,0001423221-26-000048,2026-05-01,2026-07-31,26504000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/1423221/000142322126000048/nx-20260731.htm
+EYE,0001710155-26-000008,2026-07-05,2026-10-03,19188000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/1710155/000171015526000008/eye-20261003.htm
+STBA,0000719220-26-000122,2026-07-01,2026-09-30,38603000,no_unique_statement,,,,,,https://www.sec.gov/Archives/edgar/data/719220/000071922026000122/stba-20260930.htm
+ENVA,0001193125-26-429122,2026-07-01,2026-09-30,107304000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/1529864/000119312526429122/enva-20260930.htm
+HUBG,0001193125-25-266623,2025-07-01,2025-09-30,28554000,scope_unresolved,,,,,,https://www.sec.gov/Archives/edgar/data/940942/000119312525266623/hubg-20250930.htm

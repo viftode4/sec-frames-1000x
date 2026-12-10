@@ -1,0 +1,17 @@
+ticker,period_start,period_end,statement_usd,company_facts_usd,judgment,filing_row
+AGYS,2026-07-01,2026-09-30,13177000,13177000,matches,https://www.sec.gov/Archives/edgar/data/78749/000119312526431934/agys-20260930.htm#F_5bf5b388-fa33-4f01-88df-47ac0a0fe4c0
+UNF,2026-03-01,2026-05-30,19916000,19916000,matches,https://www.sec.gov/Archives/edgar/data/717954/000162828026047621/unf-20260530.htm#f-75
+MGRC,2026-07-01,2026-09-30,48803000,48803000,matches,https://www.sec.gov/Archives/edgar/data/752714/000119312526436106/mgrc-20260930.htm#F_6e7c4f41-8fad-40ee-ab07-c2d47c016272
+CSW,2026-07-01,2026-09-30,47342000,47342000,matches,https://www.sec.gov/Archives/edgar/data/1624794/000162479426000057/cswi-20260930.htm#f-74
+CON,2026-07-01,2026-09-30,65886000,65886000,matches,https://www.sec.gov/Archives/edgar/data/2014596/000201459626000077/cghp-20260930.htm#f-153
+GTES,2026-06-28,2026-09-26,86500000,86500000,matches,https://www.sec.gov/Archives/edgar/data/1718512/000162828026068578/gtes-20260926.htm#f-100
+PFBC,,,,,no EDGAR 10-Q,
+SCL,2026-07-01,2026-09-30,17813000,17813000,matches,https://www.sec.gov/Archives/edgar/data/94049/000119312526447581/scl-20260930.htm#F_629a1db7-9b29-46be-8d4c-c7df7ca1d55b
+APLE,2026-07-01,2026-09-30,60473000,60473000,matches,https://www.sec.gov/Archives/edgar/data/1418121/000119312526449872/aple-20260930.htm#F_7ebf3067-7dc3-4e1c-aaba-93f5d9d1b529
+RHP,2026-07-01,2026-09-30,40208000,40208000,matches,https://www.sec.gov/Archives/edgar/data/1040829/000110465926121837/rhp-20260930x10q.htm#Tc_WXzAoR5xoUCAnT54XW7MoA_37_3
+VIR,2026-07-01,2026-09-30,-96252000,-96252000,matches,https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm#f-169
+NX,2026-05-01,2026-07-31,26504000,26504000,matches,https://www.sec.gov/Archives/edgar/data/1423221/000142322126000048/nx-20260731.htm#f-168
+EYE,2026-07-05,2026-10-03,19188000,19188000,matches,https://www.sec.gov/Archives/edgar/data/1710155/000171015526000008/eye-20261003.htm#f-174
+STBA,2026-07-01,2026-09-30,38603000,38603000,matches,https://www.sec.gov/Archives/edgar/data/719220/000071922026000122/stba-20260930.htm#f-220
+ENVA,2026-07-01,2026-09-30,107304000,107304000,matches,https://www.sec.gov/Archives/edgar/data/1529864/000119312526429122/enva-20260930.htm#F_3bda0186-4487-44af-9279-6456d6923387
+HUBG,2025-07-01,2025-09-30,28554000,28554000,matches,https://www.sec.gov/Archives/edgar/data/940942/000119312525266623/hubg-20250930.htm#F_cfd433b9-e122-4e0a-8dcd-a68665b7d596

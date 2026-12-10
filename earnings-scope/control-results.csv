@@ -1,0 +1,2 @@
+ticker,accession,start,end,baseline,status,parent,parent_tag,parent_id,standard_id,nci_id,filing_url
+DFNS,0001185185-26-005592,2026-07-01,2026-09-30,11122000,scope_warning,1.1429E+7,dfns:NetIncomeLossAttributabletoParent,ixv-13117,ixv-13121,ixv-13113,https://www.sec.gov/Archives/edgar/data/1787518/000118518526005592/t3def10q093026.htm

@@ -1,0 +1,84 @@
+{
+  "seed": "pdfmut-parent-scope-2026-12-10",
+  "universe_sha256": "296f18b4f386d70c113ccb278e181471e9e7989c7956f6894bf9fc8f22a7951a",
+  "excluded": [
+    "ABM",
+    "CNK",
+    "DFNS",
+    "DNOW",
+    "ECPG",
+    "GBX",
+    "GFF",
+    "LYFT",
+    "OPLN",
+    "UCTT",
+    "UFPT"
+  ],
+  "filing_cutoff": "2026-12-09",
+  "issuers": [
+    {
+      "ticker": "AGYS",
+      "name": "AGILYSYS INC"
+    },
+    {
+      "ticker": "UNF",
+      "name": "UNIFIRST"
+    },
+    {
+      "ticker": "MGRC",
+      "name": "MCGRATH RENT"
+    },
+    {
+      "ticker": "CSW",
+      "name": "CSW INDUSTRIALS"
+    },
+    {
+      "ticker": "CON",
+      "name": "CONCENTRA GROUP HOLDINGS PARENT IN"
+    },
+    {
+      "ticker": "GTES",
+      "name": "GATES INDUSTRIAL PLC"
+    },
+    {
+      "ticker": "PFBC",
+      "name": "PREFERRED BANK"
+    },
+    {
+      "ticker": "SCL",
+      "name": "STEPAN"
+    },
+    {
+      "ticker": "APLE",
+      "name": "APPLE HOSPITALITY REIT INC"
+    },
+    {
+      "ticker": "RHP",
+      "name": "RYMAN HOSPITALITY PROPERTIES REIT"
+    },
+    {
+      "ticker": "VIR",
+      "name": "VIR BIOTECHNOLOGY"
+    },
+    {
+      "ticker": "NX",
+      "name": "QUANEX BUILDING PRODUCTS CORP"
+    },
+    {
+      "ticker": "EYE",
+      "name": "NATIONAL VISION HOLDINGS"
+    },
+    {
+      "ticker": "STBA",
+      "name": "S AND T BANCORP INC"
+    },
+    {
+      "ticker": "ENVA",
+      "name": "ENOVA INTERNATIONAL"
+    },
+    {
+      "ticker": "HUBG",
+      "name": "HUB GROUP CLASS A"
+    }
+  ]
+}
