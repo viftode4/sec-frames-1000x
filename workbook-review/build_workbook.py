@@ -99,7 +99,48 @@ def add_scale_review(book, input_path, observation_keys):
             row[-1].style = "Hyperlink"
 
 
-def build(input_csv, output, figure_links=None, scale_review=None):
+def add_target_period_review(book, requests, evidence):
+    from target_period import EVIDENCE_FIELDS, period_key, resolve
+
+    sheet = book.create_sheet("Target refresh", 1)
+    add_table(sheet, resolve(requests, evidence),
+              ("Ticker", "Requested metric", "Period start", "Period end", "Unit",
+               "Review status", "Verified value", "Source type", "Source", "Locator"),
+              (12, 49, 14, 14, 12, 34, 20, 25, 20, 68))
+    for row in sheet.iter_rows(min_row=2):
+        for index in (2, 3):
+            row[index].number_format = "yyyy-mm-dd"
+        row[6].number_format = "#,##0.########"
+        if row[8].value:
+            row[8].hyperlink = row[8].value
+            row[8].value = "Open source"
+            row[8].style = "Hyperlink"
+        for index in (0, 1, 4, 9):
+            row[index].data_type = "s"
+        row[9].alignment = Alignment(wrap_text=True, vertical="center")
+        sheet.row_dimensions[row[0].row].height = 36
+
+    sources = book.create_sheet("Target sources", 2)
+    add_table(sources,
+              ((*period_key(row), row["source_kind"], Decimal(row["value"]) if row["value"] else None,
+                row["url"], row["locator"]) for row in read_rows(evidence, EVIDENCE_FIELDS)),
+              ("Ticker", "Source metric", "Period start", "Period end", "Unit",
+               "Source type", "Reported or derived value", "Source", "Locator"),
+              (12, 49, 14, 14, 12, 26, 22, 20, 68))
+    for row in sources.iter_rows(min_row=2):
+        for index in (2, 3):
+            row[index].number_format = "yyyy-mm-dd"
+        row[6].number_format = "#,##0.########"
+        row[7].hyperlink = row[7].value
+        row[7].value = "Open source"
+        row[7].style = "Hyperlink"
+        for index in (0, 1, 4, 8):
+            row[index].data_type = "s"
+        row[8].alignment = Alignment(wrap_text=True, vertical="center")
+        sources.row_dimensions[row[0].row].height = 36
+
+
+def build(input_csv, output, figure_links=None, scale_review=None, target_period=None):
     with input_csv.open(newline="") as stream:
         source_rows = list(csv.DictReader(stream))
 
@@ -147,6 +188,8 @@ def build(input_csv, output, figure_links=None, scale_review=None):
         guide.append(("Reported figure", f"{len(links)} checked links open at the figure in the original filing. Other rows link to the filing index and Company Facts."))
     if scale_review is not None:
         guide.append(("Scale review", "Check display magnitudes against the linked statement before approving a change. The Observations tab retains the tagged values."))
+    if target_period is not None:
+        guide.append(("Target refresh", "Open the target-period review to see verified amounts, notices and unresolved cells."))
     for row in guide.iter_rows():
         row[0].font = Font(bold=True, color="183451")
         row[1].alignment = Alignment(wrap_text=True, vertical="center")
@@ -171,6 +214,8 @@ def build(input_csv, output, figure_links=None, scale_review=None):
     format_observations(review)
     if scale_review is not None:
         add_scale_review(book, scale_review, {observation_key(row) for row in source_rows})
+    if target_period is not None:
+        add_target_period_review(book, *target_period)
     book.save(output)
 
 
@@ -180,5 +225,6 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     parser.add_argument("--figure-links", type=Path)
     parser.add_argument("--scale-review", type=Path)
+    parser.add_argument("--target-period", type=Path, nargs=2, metavar=("REQUESTS", "REVIEWED_EVIDENCE"))
     args = parser.parse_args()
-    build(args.observations, args.output, args.figure_links, args.scale_review)
+    build(args.observations, args.output, args.figure_links, args.scale_review, args.target_period)
