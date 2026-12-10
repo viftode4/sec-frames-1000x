@@ -39,12 +39,13 @@ uv run --no-project --with openpyxl==3.1.5 python build_workbook.py \
   holdout-observations.csv /tmp/filing-refresh.xlsx --scale-review holdout-review.csv
 ```
 
-To re-run the filing check using the supplied input rows and your contact in the SEC user agent:
+To reproduce the frozen filing check, use the original checker and put your contact in the SEC user agent.
 
 ```sh
+git show e96f68d078d083e0e5eebeb944f666571f2debb3:scale-reconciliation/replay-statement-scale.py > /tmp/filing-review-e96f68d.py
 SEC_USER_AGENT='Your Name you@example.com' \
   uv run --no-project --with lxml python scan_workbook_scale.py holdout-observations.csv \
-  --checker ../scale-reconciliation/replay-statement-scale.py \
+  --checker /tmp/filing-review-e96f68d.py \
   --cache /tmp/filing-review-sec --out /tmp/holdout-review.csv --manifest /tmp/holdout-sources.json
 ```
 

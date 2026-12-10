@@ -1,0 +1,43 @@
+{
+  "checker_sha256": "931fd094dd92f3fd7e90238865932e6bbf2475886992b6e07720d96364e7ba0c",
+  "counts": {
+    "agrees": 61,
+    "missing_heading": 52,
+    "other_unit": 28
+  },
+  "filings": {
+    "0000002488-26-000191": {
+      "sha256": "7da5ed03755c93dd7992309b1e67e3e2cdc829f7f270434057eef494fed40563",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+    },
+    "0000060667-26-000130": {
+      "sha256": "d4d7316f735d63a8519bdfc5721fa3e7d41070a7fb701e19c62b10bf3c50436e",
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000130/low-20261030.htm"
+    },
+    "0000080661-26-000379": {
+      "sha256": "1fe4fd010305b007cf18ea219de748bea52833af7e978545a29a5d33bd18b558",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000379/pgr-20260930.htm"
+    },
+    "0000766704-26-000046": {
+      "sha256": "02a1e8c91ade92ac6592a0c7cefd0655a7763c091bd91c98999ed5ec217dc548",
+      "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000046/well-20260930.htm"
+    },
+    "0000896159-26-000021": {
+      "sha256": "32732c006c11e00987acfc6c51929c8f96ef5aad3b196dbf10a7fa68bdd00b90",
+      "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm"
+    },
+    "0001141391-26-000124": {
+      "sha256": "53f8f1efd25b5c7a19af201c9d50b5345d6b01cb9ab89712e79b36fa4192dc86",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000124/ma-20260930.htm"
+    },
+    "0001403161-26-000134": {
+      "sha256": "3719f8ab39cd08ec07968ac278e87373fadfb1bc0b791c31488f584340da4267",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm"
+    },
+    "0001594805-26-000068": {
+      "sha256": "bb9fa9fcb422a7c6e92057610ef7b528c967ac9dcf2e9539f1e169a5ed49b63c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm"
+    }
+  },
+  "observations_sha256": "b7a68688344638cedb9c9f6aa3b016189ba4b5f2201966fe4dec7b5062371adc"
+}

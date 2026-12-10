@@ -1,0 +1,5 @@
+cik,accession,concept,start,end,unit,value,status,display_magnitude_usd,heading,statement_url
+18230,0000018230-26-000057,Assets,,2025-12-31,USD,98585000000,agrees,9.8585E+10,(Dollars in millions),https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm#f-189
+18230,0000018230-26-000057,Assets,,2026-09-30,USD,106843000000,agrees,1.06843E+11,(Dollars in millions),https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm#f-188
+18230,0000018230-26-000057,LiabilitiesAndStockholdersEquity,,2025-12-31,USD,98585000000,agrees,9.8585E+10,(Dollars in millions),https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm#f-243
+18230,0000018230-26-000057,LiabilitiesAndStockholdersEquity,,2026-09-30,USD,106843000000,agrees,1.06843E+11,(Dollars in millions),https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm#f-242

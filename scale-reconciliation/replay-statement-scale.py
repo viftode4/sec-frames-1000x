@@ -27,19 +27,30 @@ def clean(node):
     return " ".join(node.text_content().replace("\u200b", "").split())
 
 
+def preceding_text(node):
+    for sibling in node.itersiblings(preceding=True):
+        if not isinstance(sibling.tag, str):
+            continue
+        if sibling.tag not in {"p", "div", "span"} or sibling.xpath(".//table"):
+            break
+        paragraph = clean(sibling)
+        if paragraph:
+            return paragraph
+    return ""
+
+
 def headings(table):
-    """Read the opening table rows and the nearest nonempty text sibling."""
+    """Read opening rows and a heading adjacent to the table or its wrapper."""
     nodes = table.xpath("./caption | ./thead/tr | ./tr | ./tbody/tr")[:5]
     candidates = [clean(node) for node in nodes]
-    for node in table.itersiblings(preceding=True):
-        if not isinstance(node.tag, str):
-            continue
-        if node.tag not in {"p", "div", "span"} or node.xpath(".//table"):
-            break
-        paragraph = clean(node)
-        if paragraph:
-            candidates.append(paragraph)
-            break
+    candidates.append(preceding_text(table))
+    parent = table.getparent()
+    if (parent is not None and parent.tag == "div" and len(parent) == 1
+            and not (parent.text or "").strip() and not (table.tail or "").strip()):
+        heading = preceding_text(parent)
+        if re.fullmatch(r"\(?\s*(?:dollars|u\.s\. dollars|\$)\s+in\s+"
+                        r"(?:thousands|millions|billions)\s*\)?", heading, re.I):
+            candidates.append(heading)
     return [candidate for candidate in candidates if SCALE_WORDS.search(candidate)]
 
 
