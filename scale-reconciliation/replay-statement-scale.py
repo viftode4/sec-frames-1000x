@@ -55,19 +55,32 @@ def headings(table):
 
 
 def local_check(tree, cik, concept, period, tagged_value):
+    instance_prefixes = {
+        attribute.removeprefix("xmlns:")
+        for attribute, uri in tree.attrib.items()
+        if attribute.startswith("xmlns:") and uri == "http://www.xbrl.org/2003/instance"
+    }
+
+    def instance_tags(*names):
+        return {f"{prefix}:{name}" for prefix in instance_prefixes for name in names}
+
+    if not instance_prefixes:
+        return "missing_heading", None, []
+
     contexts = set()
-    for context in tree.iter("xbrli:context"):
-        if context.xpath('.//*[local-name()="xbrli:segment" or local-name()="xbrli:scenario"]/*'):
+    for context in tree.iter(*instance_tags("context")):
+        if any(len(node) for node in context.iterdescendants(*instance_tags("segment", "scenario"))):
             continue
-        identifiers = context.xpath('.//*[local-name()="xbrli:identifier"]')
-        periods = context.xpath('.//*[local-name()="xbrli:period"]')
+        identifiers = list(context.iterdescendants(*instance_tags("identifier")))
+        periods = list(context.iterdescendants(*instance_tags("period")))
         if (len(identifiers) == 1 and clean(identifiers[0]).lstrip("0") == cik.lstrip("0")
                 and len(periods) == 1 and tuple(map(clean, periods[0])) == period):
             contexts.add(context.get("id"))
 
     usd = {
-        unit.get("id") for unit in tree.iter("xbrli:unit")
-        if len(unit) == 1 and clean(unit[0]) == "iso4217:USD"
+        unit.get("id") for unit in tree.iter(*instance_tags("unit"))
+        if len(unit) == 1 and unit[0].tag in instance_tags("measure")
+        and clean(unit[0]) == "iso4217:USD"
     }
     evidence = []
     visible_values = set()

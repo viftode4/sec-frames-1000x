@@ -1,0 +1,136 @@
+[
+  {
+    "issuer": "Golden Sun Technology Group Limited",
+    "concept": "us-gaap:LiabilitiesAndStockholdersEquity",
+    "period_end": "2024-09-30",
+    "filed": "2025-02-14",
+    "tagged_usd": "17083469000",
+    "reference_usd": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/1826376/000121390025013985/ea0229711-20f_goldensun.htm#ixv-29125",
+    "source_sha256": "df8d27b257c2f91177b7eb9019b927a61188d4c0de07ae3a38c79a2c648e2e32",
+    "status": "agrees",
+    "display_magnitude_usd": "1.7083469E+10",
+    "locators": [
+      {
+        "id": "ixv-29125",
+        "heading": [
+          "(Amounts in thousands of U.S. dollars (\u201c$\u201d), except for number of shares)"
+        ]
+      }
+    ],
+    "outcome": "unscored",
+    "days_before_cited_comparative": null
+  },
+  {
+    "issuer": "Golden Sun Technology Group Limited",
+    "concept": "us-gaap:LiabilitiesAndStockholdersEquity",
+    "period_end": "2024-09-30",
+    "filed": "2025-08-08",
+    "tagged_usd": "17083469",
+    "reference_usd": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/1826376/000121390025073290/ea025197301ex99-1_golden.htm",
+    "source_sha256": "3c180cd0944dd8f20db525fc813e8bf5722bbd9353882fb529a8917da39451fe",
+    "status": "missing_heading",
+    "display_magnitude_usd": null,
+    "locators": [],
+    "outcome": "unscored",
+    "days_before_cited_comparative": null
+  },
+  {
+    "issuer": "Metalink Ltd.",
+    "concept": "us-gaap:LiabilitiesAndStockholdersEquity",
+    "period_end": "2021-12-31",
+    "filed": "2022-04-27",
+    "tagged_usd": "1888",
+    "reference_usd": "1888000",
+    "source": "https://www.sec.gov/Archives/edgar/data/1098462/000109690622000962/mtlk-20211231.htm",
+    "source_sha256": "0ab6ecf2bddbba4c9c317e0426b24663037fdb88ada60b5ab8d13215f8e6ebe1",
+    "status": "missing_heading",
+    "display_magnitude_usd": null,
+    "locators": [],
+    "outcome": "missed_error",
+    "days_before_cited_comparative": null
+  },
+  {
+    "issuer": "Metalink Ltd.",
+    "concept": "us-gaap:LiabilitiesAndStockholdersEquity",
+    "period_end": "2021-12-31",
+    "filed": "2023-04-27",
+    "tagged_usd": "1888000",
+    "reference_usd": "1888000",
+    "source": "https://www.sec.gov/Archives/edgar/data/1098462/000109690623000926/mtlk-20221231.htm",
+    "source_sha256": "a324c26e9c2e3e2961fdce509362feb73df5068ca98982dc307feb4d5d477b34",
+    "status": "missing_heading",
+    "display_magnitude_usd": null,
+    "locators": [],
+    "outcome": "no_warning_on_correct",
+    "days_before_cited_comparative": null
+  },
+  {
+    "issuer": "Universe Pharmaceuticals INC",
+    "concept": "us-gaap:Assets",
+    "period_end": "2024-09-30",
+    "filed": "2025-04-29",
+    "tagged_usd": "67953393",
+    "reference_usd": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/1809616/000121390025036798/ea0228075-20f_universe.htm#ixv-22458",
+    "source_sha256": "bd727826b41ac673e5ebdf211e221af9649d39458cbf6109e051219d5c26275a",
+    "status": "missing_heading",
+    "display_magnitude_usd": null,
+    "locators": [],
+    "outcome": "unscored",
+    "days_before_cited_comparative": null
+  },
+  {
+    "issuer": "Universe Pharmaceuticals INC",
+    "concept": "us-gaap:Assets",
+    "period_end": "2024-09-30",
+    "filed": "2026-01-29",
+    "tagged_usd": "67953393000",
+    "reference_usd": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/1809616/000121390026009000/ea0273969-20f_universe.htm#ixv-23287",
+    "source_sha256": "f8d0db980b8d36a935805395058c0584a7340dd043bd36754e233829abacff6c",
+    "status": "missing_heading",
+    "display_magnitude_usd": null,
+    "locators": [],
+    "outcome": "unscored",
+    "days_before_cited_comparative": null
+  },
+  {
+    "issuer": "Meta Data Limited",
+    "concept": "us-gaap:Liabilities",
+    "period_end": "2023-08-31",
+    "filed": "2023-12-26",
+    "tagged_usd": "116350000",
+    "reference_usd": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/1722380/000121390023098624/f20f2023_metadata.htm",
+    "source_sha256": "07adda97a468a0128518739549a293c9bd12d6107215772c4dc9df6c491c2fa1",
+    "status": "agrees",
+    "display_magnitude_usd": "1.16350E+8",
+    "locators": [
+      {
+        "id": null,
+        "heading": [
+          "(Amounts in thousands of U.S. dollars (\u201c$\u201d) and in thousands of shares except for per share data)"
+        ]
+      }
+    ],
+    "outcome": "unscored",
+    "days_before_cited_comparative": null
+  },
+  {
+    "issuer": "Meta Data Limited",
+    "concept": "us-gaap:Liabilities",
+    "period_end": "2023-08-31",
+    "filed": "2024-08-29",
+    "tagged_usd": "116350",
+    "reference_usd": null,
+    "source": "https://www.sec.gov/Archives/edgar/data/1722380/000121390024073872/ea021234101ex99-1_meta.htm",
+    "source_sha256": "a1f106da61c9b037719452e5fa88f7ebb48be6877567c0c80efe380cff163244",
+    "status": "missing_heading",
+    "display_magnitude_usd": null,
+    "locators": [],
+    "outcome": "unscored",
+    "days_before_cited_comparative": null
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "observed_utc_date": "2026-12-10",
+  "cik": 1098462,
+  "period_end": "2021-12-31",
+  "company_concept": {
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001098462/us-gaap/LiabilitiesAndStockholdersEquity.json",
+    "response_sha256": "abe19dd3c840ff0e42f54ab4cf9406b349f1fcaac06dbb9ef449290fe3405d59",
+    "records": [
+      {
+        "end": "2021-12-31",
+        "val": 1888,
+        "accn": "0001096906-22-000962",
+        "fy": 2021,
+        "fp": "FY",
+        "form": "20-F",
+        "filed": "2022-04-27"
+      },
+      {
+        "end": "2021-12-31",
+        "val": 1888000,
+        "accn": "0001096906-23-000926",
+        "fy": 2022,
+        "fp": "FY",
+        "form": "20-F",
+        "filed": "2023-04-27",
+        "frame": "CY2021Q4I"
+      }
+    ]
+  },
+  "frame": {
+    "url": "https://data.sec.gov/api/xbrl/frames/us-gaap/LiabilitiesAndStockholdersEquity/USD/CY2021Q4I.json",
+    "response_sha256": "2f0b86d5a94beeebb7e3c294b14ecf2cb55e9865b6b82d105c0fbde849dcb307",
+    "records": [
+      {
+        "accn": "0001096906-23-000926",
+        "cik": 1098462,
+        "entityName": "Metalink Ltd.",
+        "loc": "IL-",
+        "end": "2021-12-31",
+        "val": 1888000
+      }
+    ]
+  }
+}
