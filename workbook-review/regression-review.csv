@@ -1,0 +1,6 @@
+cik,accession,concept,start,end,unit,value,status,display_magnitude_usd,heading,statement_url
+2186,0001654954-24-005809,Assets,,2024-03-31,USD,50579,scale_conflict,5.0579E+7,"(In thousands, except share data)",https://www.sec.gov/Archives/edgar/data/2186/000165495424005809/bkti_10q.htm#fid_448
+2186,0001654954-24-005809,Liabilities,,2024-03-31,USD,29062,scale_conflict,2.9062E+7,"(In thousands, except share data)",https://www.sec.gov/Archives/edgar/data/2186/000165495424005809/bkti_10q.htm#fid_474
+2186,0001654954-24-005809,StockholdersEquity,,2024-03-31,USD,21517,scale_conflict,2.1517E+7,"(In thousands, except share data)",https://www.sec.gov/Archives/edgar/data/2186/000165495424005809/bkti_10q.htm#fid_488
+2186,0001654954-24-005809,LiabilitiesAndStockholdersEquity,,2024-03-31,USD,50579,scale_conflict,5.0579E+7,"(In thousands, except share data)",https://www.sec.gov/Archives/edgar/data/2186/000165495424005809/bkti_10q.htm#fid_490
+1855447,0000950170-24-059479,RevenueFromContractWithCustomerExcludingAssessedTax,2024-01-01,2024-03-31,USD,9802000000,ambiguous_heading,,(in thousands) 2024 2023 | The following table summarizes net revenue by major geographic region (in millions):,https://www.sec.gov/Archives/edgar/data/1855447/000095017024059479/tygo-20240331.htm#F_1a80d5d7-e52c-4776-9c1f-f640f5c5445a

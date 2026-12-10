@@ -1,0 +1,43 @@
+{
+  "checker_sha256": "33b850b0246ff55009bc114bc3de5da1595161dcd604d8d18bf0c9769340b6c8",
+  "counts": {
+    "agrees": 67,
+    "missing_heading": 44,
+    "other_unit": 27
+  },
+  "filings": {
+    "0000018230-26-000057": {
+      "sha256": "296c7a79fc083e49f20ca341a8b9bacf173805ac00097ce5f3cc86ff531366c8",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
+    },
+    "0000097476-26-000169": {
+      "sha256": "d05e98afba348e9ee153d990446b96746fbb7c9b178e5ae058bdf073b7bf34cd",
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm"
+    },
+    "0000723125-26-000023": {
+      "sha256": "de59f0c84bbb0d94d8d53bb2f998695cdfe57c8bae97665d2905b782f15eb7e8",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+    },
+    "0000895421-26-000293": {
+      "sha256": "8787aaf069cfdf030566ae1e404b35665345be27996e7bff20db322a57f7d72a",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm"
+    },
+    "0001035267-26-000071": {
+      "sha256": "4807e40a3c292f220626b3633e29d6d692873fae23e1bf6cfe33776d3beb5950",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm"
+    },
+    "0001193125-26-451802": {
+      "sha256": "f160a8bd7e24b926400782ee85fbeb01e1cc99f7b3fea92a12c6a46a22a10e63",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526451802/d179995d10q.htm"
+    },
+    "0001193125-26-452412": {
+      "sha256": "9c81c6f722ecc1cf0457c6bf4a01cbb0ed09cec4c2101fae434bbc3aecdefc20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+    },
+    "0001628280-26-066775": {
+      "sha256": "c1ffec6bbb7ef218b517886263ced7f4cf9bf8cd2700e9ab37b936ae6c732c21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+    }
+  },
+  "observations_sha256": "fae7d9b0cbcf58dc25be2e77ee93253c120c4ee8dd12d5cbcffc7967720767a2"
+}

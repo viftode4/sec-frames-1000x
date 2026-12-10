@@ -1,0 +1,18 @@
+{
+  "checker_sha256": "33b850b0246ff55009bc114bc3de5da1595161dcd604d8d18bf0c9769340b6c8",
+  "counts": {
+    "ambiguous_heading": 1,
+    "scale_conflict": 4
+  },
+  "filings": {
+    "0000950170-24-059479": {
+      "sha256": "32752345dc082557c9fcad32948e55dcde7e736315ec95cd817301912a53e2af",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855447/000095017024059479/tygo-20240331.htm"
+    },
+    "0001654954-24-005809": {
+      "sha256": "06fd67d55e998fd5e2f052ed779e8c39186c905339a1c472439e8415d2718741",
+      "url": "https://www.sec.gov/Archives/edgar/data/2186/000165495424005809/bkti_10q.htm"
+    }
+  },
+  "observations_sha256": "ddf57a2412e62d647d92e64cd8ba1cf4ba587c39954924be9a515d32e0d3a80c"
+}

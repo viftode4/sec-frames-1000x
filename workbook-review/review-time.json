@@ -1,0 +1,132 @@
+{
+  "elapsed_seconds_medians": {
+    "baseline": 29.65,
+    "assisted": 20.5
+  },
+  "runs": [
+    {
+      "reviewer": "r1",
+      "bundle": "A",
+      "arm": "assisted",
+      "elapsed_seconds": 14.6,
+      "answers": [
+        {
+          "ticker": "ISRG",
+          "disposition": "keep",
+          "amount_usd": 19349100000,
+          "source": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm#f-52",
+          "evidence": "Balance sheet, Total assets, September 30, 2026 column: $19,349.1. Heading states in millions (except par values)."
+        },
+        {
+          "ticker": "BKTI",
+          "disposition": "scale_correction",
+          "amount_usd": 50579000,
+          "source": "https://www.sec.gov/Archives/edgar/data/2186/000165495424005809/bkti_10q.htm#fid_448",
+          "evidence": "Condensed Consolidated Balance Sheets, Total assets, March 31, 2024 column: $50,579. Heading states In thousands, except share data."
+        },
+        {
+          "ticker": "TXN",
+          "disposition": "keep",
+          "amount_usd": 36839000000,
+          "source": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm#f-182",
+          "evidence": "Consolidated Balance Sheets, Total assets, September 30, 2026 column: $36,839. Heading states In millions, except par value."
+        }
+      ],
+      "wrong_amounts": 0,
+      "wrong_actions": 0
+    },
+    {
+      "reviewer": "r1",
+      "bundle": "B",
+      "arm": "baseline",
+      "elapsed_seconds": 44.3,
+      "answers": [
+        {
+          "ticker": "BX",
+          "disposition": "keep",
+          "amount_usd": 49635967000,
+          "source": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526451802/bx-20260930.htm#ixv-91584",
+          "evidence": "Condensed Consolidated Statements of Financial Condition (Unaudited), Total Assets, September 30, 2026 column: $49,635,967. Heading states Dollars in Thousands, Except Share Data."
+        },
+        {
+          "ticker": "TYGO",
+          "disposition": "scale_correction",
+          "amount_usd": 9802000,
+          "source": "https://www.sec.gov/Archives/edgar/data/1855447/000095017024059479/tygo-20240331.htm#F_a66d49f7-5b57-4cff-bf73-cdbee8cc8217",
+          "evidence": "Condensed Consolidated Statements of Operations and Comprehensive (Loss) Income, Net revenue, three months ended March 31, 2024: $9,802. Heading states In thousands, except share and per share data."
+        },
+        {
+          "ticker": "CAT",
+          "disposition": "keep",
+          "amount_usd": 106843000000,
+          "source": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm#f-188",
+          "evidence": "Consolidated Statement of Financial Position, Total assets, September 30, 2026 column: $106,843. Heading states Dollars in millions."
+        }
+      ],
+      "wrong_amounts": 0,
+      "wrong_actions": 0
+    },
+    {
+      "reviewer": "r2",
+      "bundle": "A",
+      "arm": "baseline",
+      "elapsed_seconds": 15.0,
+      "answers": [
+        {
+          "ticker": "ISRG",
+          "disposition": "keep",
+          "amount_usd": 19349100000,
+          "source": "#f-52",
+          "evidence": "Balance sheet Total assets prints $19,349.1 under September 30, 2026. The heading says in millions (except par values)."
+        },
+        {
+          "ticker": "BKTI",
+          "disposition": "scale_correction",
+          "amount_usd": 50579000,
+          "source": "#fid_448",
+          "evidence": "Condensed Consolidated Balance Sheets Total assets prints $50,579 under March 31, 2024. The heading says In thousands, except share data."
+        },
+        {
+          "ticker": "TXN",
+          "disposition": "keep",
+          "amount_usd": 36839000000,
+          "source": "#f-182",
+          "evidence": "Consolidated Balance Sheets Total assets prints $36,839 under September 30, 2026. The heading says In millions, except par value."
+        }
+      ],
+      "wrong_amounts": 0,
+      "wrong_actions": 0
+    },
+    {
+      "reviewer": "r2",
+      "bundle": "B",
+      "arm": "assisted",
+      "elapsed_seconds": 26.4,
+      "answers": [
+        {
+          "ticker": "BX",
+          "disposition": "keep",
+          "amount_usd": 49635967000,
+          "source": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526451802/d179995d10q.htm#ixv-91584",
+          "evidence": "Condensed Consolidated Statements of Financial Condition (Unaudited) prints Total Assets of $49,635,967 under September 30, 2026 and says Dollars in Thousands, Except Share Data."
+        },
+        {
+          "ticker": "TYGO",
+          "disposition": "scale_correction",
+          "amount_usd": 9802000,
+          "source": "https://www.sec.gov/Archives/edgar/data/1855447/000095017024059479/tygo-20240331.htm#F_a66d49f7-5b57-4cff-bf73-cdbee8cc8217",
+          "evidence": "Condensed Consolidated Statements of Operations and Comprehensive (Loss) Income prints Net revenue of $9,802 for the three months ended March 31, 2024 and says In thousands, except share and per share data. The geographic note's Total net revenue matches at 9,802 and its column header says in thousands, although its lead-in says in millions."
+        },
+        {
+          "ticker": "CAT",
+          "disposition": "keep",
+          "amount_usd": 106843000000,
+          "source": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm#f-188",
+          "evidence": "Consolidated Statement of Financial Position (Unaudited) prints Total assets of $106,843 under September 30, 2026 and says Dollars in millions."
+        }
+      ],
+      "wrong_amounts": 0,
+      "wrong_actions": 0
+    }
+  ]
+}

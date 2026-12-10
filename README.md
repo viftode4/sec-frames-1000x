@@ -16,6 +16,10 @@ Made by SLIME
 
 Ten source-checked examples and a 191-pair replay use other accounting terms from the same accessions to show which value reconciles. Runway Growth Finance printed the same number in three annual reports and tagged it as $576 thousand, $576 million and $576 billion. [See the examples and rerun the check](scale-reconciliation/).
 
+## Excel refresh with source-scale review
+
+The [eight-issuer workbook and timed review](workbook-review/) show how to flag filing-scale issues before changing a spreadsheet cell. The normal refresh and the known BK and Tigo cases are available as separate workbooks.
+
 ## Which side is wrong? (added 7 Dec)
 
 `judge.py` compares both values with the same concept's values in the 8 nearest other periods from the filer's companyfacts. Of 1,176 judged 2026 conflicts: in 773 the 2026 value is the outlier, in 346 the older value is, 57 unclear. `judged-2026.csv` has the verdict per row; `bad-2026-accessions.csv` lists 161 2026 filings (133 filers) that carry at least one such fact (Magnachip 0001193125-26-214750 has 33). This is a heuristic, not a filing-by-filing check.
