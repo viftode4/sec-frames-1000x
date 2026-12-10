@@ -1,5 +1,7 @@
 # Which SEC tag is off by 1,000×?
 
+[December 10 follow-up](filing-local-check.md) reviews all 21 arithmetic calls in the original documents and tests a check that uses a single filing. Live SEC Frames still serves three wrong-scale balance-sheet fields from the same BK Technologies filing.
+
 Runway Growth Finance printed the same 2022 net-assets figure, **576,052**, in three annual reports. The inline XBRL encodes it three ways.
 
 | Annual report | Inline scale | Tagged USD |
@@ -24,7 +26,7 @@ We ran the check on all 191 rows from the existing judged table whose second fil
 | No equation has unchanged, unambiguous companion terms | 154 |
 | The pair is not an exact same-sign 1,000× match | 12 |
 
-Nine of the 21 supported pairs disagree with the previous neighboring-period verdict. Five of those nine are the Tigo cases verified directly in both original documents. The other four disagreements remain arithmetic candidates. Accounting identities can fail across presentation scopes, and several tags can share the same scale mistake. This pilot measures resolution coverage on flagged rows. Estimating precision or recall would require a separately labeled sample.
+Nine of the 21 supported pairs disagree with the previous neighboring-period verdict. Five are the Tigo cases verified in the first review. The December 10 review verified the remaining four and the 12 arithmetic calls that agreed with the previous verdict. Accounting identities can fail across presentation scopes, and several tags can share the same scale mistake. Estimating precision or recall beyond these selected rows requires a separately labeled sample.
 
 ## Replay
 

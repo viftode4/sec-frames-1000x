@@ -1,0 +1,151 @@
+{
+  "checked_date_utc": "2026-12-10",
+  "cik": "2186",
+  "accession": "0001654954-24-005809",
+  "period_end": "2024-03-31",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/2186/000165495424005809/bkti_10q.htm",
+  "companyfacts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002186.json",
+  "companyfacts_sha256": "331566d4b77dbfa96cfc0ac2d8ce08bc842a5f0e3782a32d08f91681da9ce8c3",
+  "concepts": {
+    "Assets": {
+      "url": "https://data.sec.gov/api/xbrl/frames/us-gaap/Assets/USD/CY2024Q1I.json",
+      "sha256": "5e2f4e09ee630e329841d44b01b0ce6afad9322df4800a87909d4bf48bf301dd",
+      "observations": [
+        {
+          "accn": "0001654954-24-005809",
+          "cik": 2186,
+          "entityName": "BK Technologies Corporation",
+          "loc": "US-FL",
+          "end": "2024-03-31",
+          "val": 50579
+        }
+      ],
+      "companyfacts_observations": [
+        {
+          "end": "2024-03-31",
+          "val": 50579,
+          "accn": "0001654954-24-005809",
+          "fy": 2024,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2024-05-09",
+          "frame": "CY2024Q1I"
+        }
+      ]
+    },
+    "Liabilities": {
+      "url": "https://data.sec.gov/api/xbrl/frames/us-gaap/Liabilities/USD/CY2024Q1I.json",
+      "sha256": "868acaf3d8ec84b5d626a2c5507d072f098f9a18cec0456fa8e691266779717c",
+      "observations": [
+        {
+          "accn": "0001654954-24-005809",
+          "cik": 2186,
+          "entityName": "BK Technologies Corporation",
+          "loc": "US-FL",
+          "end": "2024-03-31",
+          "val": 29062
+        }
+      ],
+      "companyfacts_observations": [
+        {
+          "end": "2024-03-31",
+          "val": 29062,
+          "accn": "0001654954-24-005809",
+          "fy": 2024,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2024-05-09",
+          "frame": "CY2024Q1I"
+        }
+      ]
+    },
+    "StockholdersEquity": {
+      "url": "https://data.sec.gov/api/xbrl/frames/us-gaap/StockholdersEquity/USD/CY2024Q1I.json",
+      "sha256": "a2e0b0b7fa3f07a44eb95ac2d2846e744309002b41853801c06660d0a7a66062",
+      "observations": [
+        {
+          "accn": "0001437749-25-033457",
+          "cik": 2186,
+          "entityName": "BK Technologies Corp",
+          "loc": "US-FL",
+          "end": "2024-03-31",
+          "val": 21517000
+        }
+      ],
+      "companyfacts_observations": [
+        {
+          "end": "2024-03-31",
+          "val": 21517,
+          "accn": "0001654954-24-005809",
+          "fy": 2024,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2024-05-09"
+        },
+        {
+          "end": "2024-03-31",
+          "val": 21517000,
+          "accn": "0001437749-24-035026",
+          "fy": 2024,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2024-11-14"
+        },
+        {
+          "end": "2024-03-31",
+          "val": 21517000,
+          "accn": "0001437749-25-016253",
+          "fy": 2025,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2025-05-13"
+        },
+        {
+          "end": "2024-03-31",
+          "val": 21517000,
+          "accn": "0001437749-25-026668",
+          "fy": 2025,
+          "fp": "Q2",
+          "form": "10-Q",
+          "filed": "2025-08-14"
+        },
+        {
+          "end": "2024-03-31",
+          "val": 21517000,
+          "accn": "0001437749-25-033457",
+          "fy": 2025,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2025-11-06",
+          "frame": "CY2024Q1I"
+        }
+      ]
+    },
+    "LiabilitiesAndStockholdersEquity": {
+      "url": "https://data.sec.gov/api/xbrl/frames/us-gaap/LiabilitiesAndStockholdersEquity/USD/CY2024Q1I.json",
+      "sha256": "19a205be8692e3c3429bd2d974092d717790cff06350ed475317657b937d1203",
+      "observations": [
+        {
+          "accn": "0001654954-24-005809",
+          "cik": 2186,
+          "entityName": "BK Technologies Corporation",
+          "loc": "US-FL",
+          "end": "2024-03-31",
+          "val": 50579
+        }
+      ],
+      "companyfacts_observations": [
+        {
+          "end": "2024-03-31",
+          "val": 50579,
+          "accn": "0001654954-24-005809",
+          "fy": 2024,
+          "fp": "Q1",
+          "form": "10-Q",
+          "filed": "2024-05-09",
+          "frame": "CY2024Q1I"
+        }
+      ]
+    }
+  }
+}
