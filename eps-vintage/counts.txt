@@ -1,0 +1,1 @@
+Counter({'aligned': 400446, 'scorable': 290668, 'companies': 21011, 'first_day_tie': 479, 'exact_drop': 69, 'hit': 48, 'missing': 34, 'other': 2, 'repeat': 2})
